@@ -1,0 +1,15 @@
+# Test Summary Report – Saucedemo
+
+## 1. Test Execution Summary
+Total Test Cases: 16  
+Passed: 15  
+Failed: 0
+Blocked: 1 
+
+## 2. Major Findings
+- Sorting defect
+- Checkout error handling defect
+
+## 3. Conclusion
+All critical flows validated.  
+Major user journeys (login → purchase → logout) functioning with minor defects.
